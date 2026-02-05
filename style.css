@@ -1,0 +1,32 @@
+body {
+  background-color: #f9f9f9;
+}
+
+.sidebar {
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sidebar ul li:hover {
+  background-color: #f1f1f1;
+}
+
+.sidebar i {
+  margin-right: 10px;
+}
+.card {
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
